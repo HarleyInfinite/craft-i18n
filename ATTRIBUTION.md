@@ -425,3 +425,11 @@ recorded. No other product's localisation was consulted. The existing `Adjust La
 other 14 locales are carried over unchanged from [DesignCraft `39651f6603ee2aec709c676e4a7b76e350ea1dcc`](https://github.com/storytold/designcraft/tree/39651f6603ee2aec709c676e4a7b76e350ea1dcc/crates/ui-egui/src/i18n),
 MIT OR Apache-2.0; their AI-assistance and native-speaker review status is not recorded here, and
 original wording and contributor credits remain in the upstream DesignCraft history.
+
+## LightCraft Simplified Chinese library, import and NEF messages
+
+Migrates 103 Simplified Chinese rows contributed by HarleyInfinite in
+[LightCraft #3597](https://github.com/storytold/lightcraft/pull/3597) at
+commit `3c075a89ab213c9f1b3e63b590ba9ea909c714e6` (MIT OR Apache-2.0).
+The translations were prepared with OpenAI Codex assistance from the English source.
+No native-speaker review of the entire migrated set is recorded here.
